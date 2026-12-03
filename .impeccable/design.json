@@ -290,6 +290,10 @@
         "t1": "3px",
         "t2": "5px"
       }
+    },
+    "states": {
+      "count": "every day but 11 Nov: only .countdown shows (days + hh:mm:ss), no petals over the clip",
+      "today": "11 Nov: countdown hidden, birthday card + petal shower"
     }
   },
   "components": [

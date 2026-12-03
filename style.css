@@ -35,6 +35,25 @@ body {
 .ui { position: fixed; inset: 0; pointer-events: none; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 
+/* ---------- countdown (every day but the birthday) ---------- */
+/* Ordinary days show only the countdown; 11 November shows only the birthday card. */
+body[data-day="count"] :is(.title, .vkana, .date, .poem, .wish, .count),
+body[data-day="today"] .countdown { display: none; }
+
+.countdown {
+  position: absolute; left: 8%; top: 50%; translate: 0 -50%;
+  display: grid; justify-items: start; gap: clamp(14px, 1.6vw, 24px);
+}
+.cd-num {
+  --halo: 7px;
+  font-family: var(--latin); font-weight: 800; font-size: min(36vw, 58dvh);
+  line-height: .78; letter-spacing: -.04em; font-variant-numeric: tabular-nums;
+  margin-left: -.05em;
+}
+.cd-sub { display: flex; align-items: baseline; gap: clamp(14px, 1.4vw, 22px); padding-left: .3em; }
+.cd-unit, .cd-to { font-family: var(--latin); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.cd-clock { --halo: 4px; font-family: var(--mono); font-size: clamp(28px, 3vw, 48px); font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+
 /* ---------- title ---------- */
 .title {
   position: absolute; left: 49%; top: 27%; display: grid; justify-items: start;
@@ -45,7 +64,7 @@ body {
 /* No cleared area behind any copy: the glyph field runs under everything, and every line of text casts
    a ground-colour shadow (eight crisp offsets for the edge, plus a soft blur) so it stays readable. */
 .ui { --halo: 3px; }
-.t1, .t2, .dot, .d2, .d1, .vkana, .poem span, .wish span, .count b, .count span {
+.cd-num, .cd-sub span, .t1, .t2, .dot, .d2, .d1, .vkana, .poem span, .wish span, .count b, .count span {
   --h2: calc(var(--halo) * .7);
   text-shadow:
     var(--halo) 0 var(--sky), calc(var(--halo) * -1) 0 var(--sky), 0 var(--halo) var(--sky), 0 calc(var(--halo) * -1) var(--sky),
@@ -98,6 +117,9 @@ body[data-day="today"] .d1 { color: var(--ink); -webkit-text-stroke: 0; }
 
 /* ---------- phones ---------- */
 @media (max-width: 760px) {
+  .countdown { left: var(--edge); right: var(--edge); }
+  .cd-num { font-size: min(50vw, 34dvh); --halo: 5px; }
+  .cd-sub { flex-wrap: wrap; row-gap: 8px; padding-left: .2em; }
   .title { left: var(--edge); top: calc(var(--edge) + 40px); }
   .t1 { font-size: min(10.4vw, 6dvh); }
   .t2 { font-size: min(30vw, 17dvh); }

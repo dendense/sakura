@@ -689,10 +689,17 @@ void main(){
   /* ---------- the day: Sakura is celebrated every 11 November ---------- */
   const BDAY_MONTH = 10, BDAY_DATE = 11; // 0-based month: November
   const countN = $('#count-n'), countL = $('#count-l');
-  function localToday() {
-    // ?date=YYYY-MM-DD previews another day (e.g. the birthday itself)
+  const PREVIEW = (() => {
+    // ?date=YYYY-MM-DD previews another day (e.g. the birthday itself) at the current time of day
     const q = new URLSearchParams(location.search).get('date');
-    const d = q && /^\d{4}-\d{2}-\d{2}$/.test(q) ? new Date(`${q}T12:00:00`) : new Date();
+    return q && /^\d{4}-\d{2}-\d{2}$/.test(q) ? q.split('-').map(Number) : null;
+  })();
+  function localNow() {
+    const n = new Date();
+    return PREVIEW ? new Date(PREVIEW[0], PREVIEW[1] - 1, PREVIEW[2], n.getHours(), n.getMinutes(), n.getSeconds()) : n;
+  }
+  function localToday() {
+    const d = localNow();
     return new Date(d.getFullYear(), d.getMonth(), d.getDate());
   }
   function daysUntilBirthday() {
@@ -701,6 +708,20 @@ void main(){
     if (next < today) next = new Date(today.getFullYear() + 1, BDAY_MONTH, BDAY_DATE);
     return Math.round((next - today) / 864e5); // round absorbs DST hours
   }
+  // the big countdown: whole days left after today, then what is left of today as hh:mm:ss
+  const cdD = $('#cd-d'), cdU = $('#cd-u'), cdT = $('#cd-t');
+  const pad = (n) => String(n).padStart(2, '0');
+  function tickCountdown() {
+    const days = daysUntilBirthday();
+    if (days === 0) return;
+    const now = localNow();
+    const left = Math.max(0, Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1) - now) / 1000));
+    const d = days - 1 + (left >= 86400 ? 1 : 0), r = left % 86400;
+    cdD.textContent = String(d);
+    cdU.textContent = d === 1 ? 'day' : 'days';
+    cdT.textContent = `${pad(Math.floor(r / 3600))}:${pad(Math.floor(r / 60) % 60)}:${pad(r % 60)}`;
+  }
+
   let lastDays = null;
   function updateDay() {
     const days = daysUntilBirthday();
@@ -809,7 +830,9 @@ void main(){
     try { await document.fonts.load(`500 12px ${FONT}`); await document.fonts.ready; } catch (_) {}
     resize();
     updateDay();
-    setInterval(updateDay, 60e3); // crosses midnight into (or out of) the day on its own
+    tickCountdown();
+    // every second: the clock ticks, and the page crosses midnight into (or out of) the day on its own
+    setInterval(() => { updateDay(); tickCountdown(); }, 1000);
     setMotion(S.motion);
     requestAnimationFrame(frame);
 

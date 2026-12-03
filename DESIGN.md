@@ -1,6 +1,6 @@
 ---
 name: Sakura ASCII
-description: A one-page birthday garden for Sakura, celebrated every 11 November, lettered entirely in ASCII on a pale sky ground.
+description: A big-text countdown to Sakura's birthday on 11 November that becomes the birthday card on the day, lettered over an ASCII sakura clip.
 colors:
   sky-ground: "#a9cfdd"
   sumi-ink: "#1f2428"
@@ -195,6 +195,15 @@ Flat. There are no surfaces, cards or drop shadows; the only shadow is the groun
 Square everywhere: no radius, no pill, no rounded element. The only outline is the 2px ink stroke on the hollow first 11 of the date (1.5px on phones).
 
 ## Components
+
+### Two states (`body[data-day]`)
+- **count** (every day but 11 November): only the Countdown shows over the field. Title, kana, date, poem, wish and day counter are hidden. No petals fall over the clip.
+- **today** (11 November, local time): the Countdown hides and the birthday card shows (everything below), with the petal shower over the clip.
+
+### Countdown
+- **Number:** whole days left after today, Jost 800 at min(36vw, 58dvh) (min(50vw, 34dvh) on phones), line-height 0.78, tabular figures, 7px shadow edge. Left 8%, vertically centred.
+- **Subline:** "days" (or "day" at 1) in Label type, then the rest of today as hh:mm:ss in JetBrains Mono 500 at clamp(28px, 3vw, 48px), then "until 11.11" in Label type. Wraps on phones.
+- **Clock:** ticks every second from the local clock. `?date=YYYY-MM-DD` previews a day at the current time of day.
 
 ### Title
 One h1 in two lines, left-aligned and set in mincho 800: "Happy Birthday," in Headline over さくら in Display. A vertical kana column (おたんじょうび　おめでとう, Vertical Kana type) stands beside it as a soft quiet element.
