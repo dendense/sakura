@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T02:25:12.000Z",
+  "title": "Design System: Sakura ASCII",
+  "extensions": {
+    "colorMeta": {
+      "sky-ground": {
+        "role": "primary",
+        "displayName": "Sky Ground",
+        "canonical": "#a9cfdd",
+        "oklch": "oklch(83.2% 0.045 222.2)",
+        "tonalRamp": [
+          "#050d10",
+          "#15272e",
+          "#294752",
+          "#466976",
+          "#698d9a",
+          "#8db2bf",
+          "#b5d4df",
+          "#ddf3fb"
+        ]
+      },
+      "sumi-ink": {
+        "role": "primary",
+        "displayName": "Sumi Ink",
+        "canonical": "#1f2428",
+        "oklch": "oklch(25.7% 0.010 242.1)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#212427",
+          "#3e4347",
+          "#5e6469",
+          "#81878c",
+          "#a5acb1",
+          "#c9ced3",
+          "#ebeff2"
+        ]
+      },
+      "blossom-light": {
+        "role": "secondary",
+        "displayName": "Blossom Light",
+        "canonical": "#f9d0dc",
+        "oklch": "oklch(89.6% 0.048 358.6)",
+        "tonalRamp": [
+          "#11080b",
+          "#301e24",
+          "#563942",
+          "#7b5863",
+          "#9f7a86",
+          "#c69faa",
+          "#e5c4cd",
+          "#ffe7ee"
+        ]
+      },
+      "blossom-mid": {
+        "role": "secondary",
+        "displayName": "Blossom Mid",
+        "canonical": "#ec96b0",
+        "oklch": "oklch(76.7% 0.108 0.4)",
+        "tonalRamp": [
+          "#17040a",
+          "#3c1422",
+          "#692940",
+          "#934660",
+          "#ba6983",
+          "#e38ea7",
+          "#ffb6cb",
+          "#ffdeec"
+        ]
+      },
+      "blossom-deep": {
+        "role": "secondary",
+        "displayName": "Blossom Deep",
+        "canonical": "#c05678",
+        "oklch": "oklch(59.5% 0.140 2.1)",
+        "tonalRamp": [
+          "#1a0209",
+          "#420c21",
+          "#731c3d",
+          "#a0395d",
+          "#c85e7f",
+          "#f283a4",
+          "#ffaec8",
+          "#ffd8ea"
+        ]
+      },
+      "slate-ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#3a4349",
+        "oklch": "oklch(37.7% 0.016 237.1)",
+        "tonalRamp": [
+          "#090c0d",
+          "#202528",
+          "#3c4449",
+          "#5b656b",
+          "#7e888f",
+          "#a2adb4",
+          "#c6cfd5",
+          "#e9f0f4"
+        ]
+      },
+      "night-ground": {
+        "role": "neutral",
+        "displayName": "Night Ground (dark ground)",
+        "canonical": "#000000",
+        "oklch": "oklch(0.0% 0.000 0.0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#424242",
+          "#636363",
+          "#868686",
+          "#ababab",
+          "#cecece",
+          "#eeeeee"
+        ]
+      },
+      "frost-ink": {
+        "role": "neutral",
+        "displayName": "Frost Ink (dark ground)",
+        "canonical": "#edf2f4",
+        "oklch": "oklch(95.8% 0.006 223.5)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#222425",
+          "#3f4344",
+          "#606466",
+          "#828789",
+          "#a7acad",
+          "#caced0",
+          "#eceff0"
+        ]
+      },
+      "frost-ink-2": {
+        "role": "neutral",
+        "displayName": "Frost Ink 2 (dark ground)",
+        "canonical": "#aab5ba",
+        "oklch": "oklch(76.6% 0.014 226.6)",
+        "tonalRamp": [
+          "#090c0d",
+          "#202527",
+          "#3c4448",
+          "#5b656a",
+          "#7e888d",
+          "#a2adb2",
+          "#c6cfd4",
+          "#e9f0f3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "さくら, the second line of the h1, only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "\"Happy Birthday,\", the first line of the h1."
+      },
+      "date": {
+        "displayName": "Date",
+        "purpose": "The 11.11 block; first 11 hollow on ordinary days."
+      },
+      "counter": {
+        "displayName": "Counter",
+        "purpose": "Days until 11.11, or Today on the day."
+      },
+      "poem": {
+        "displayName": "Poem",
+        "purpose": "The tanka under the date: 霜月に　咲くはずのない　花が咲く／きみが生まれた　ただそれだけで"
+      },
+      "wish": {
+        "displayName": "Wish",
+        "purpose": "The two-line wish 生まれてきてくれて、ありがとう。"
+      },
+      "vertical-kana": {
+        "displayName": "Vertical Kana",
+        "purpose": "おたんじょうび　おめでとう column beside the title (vertical-rl)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Link-buttons, counter label."
+      },
+      "glyph-field": {
+        "displayName": "Glyph Field",
+        "purpose": "Canvas cell font; size = viewport width / 140, clamped 9-13px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "source-selected-ring",
+        "value": "0 0 0 3px var(--sky), 0 0 0 5px var(--ink)",
+        "purpose": "Selected source thumbnail; the only ring in the system. Hover on an unselected slot uses --ink-2."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "All UI transitions."
+      },
+      {
+        "name": "ground-flip",
+        "value": "0.8s",
+        "purpose": "Sky/black ground change; snaps (no transition) on a new video's first reading."
+      },
+      {
+        "name": "thumb-ring",
+        "value": "0.4s",
+        "purpose": "Source ring."
+      },
+      {
+        "name": "frame-cap",
+        "value": "1000/31 ms minimum frame interval (~30 fps)",
+        "purpose": "Glyph-field render loop; paused when the tab is hidden."
+      },
+      {
+        "name": "sheen",
+        "value": "uIri 0.38",
+        "purpose": "Thin-film sheen strength on lit canopy cells only."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Motion is off (no on-page toggle), the field holds a still frame, CSS transitions dropped."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ],
+    "glyphRamp": " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$",
+    "darkGround": {
+      "lumFloor": 0.15,
+      "switchOn": 0.55,
+      "switchOff": 0.42,
+      "firstReadSnaps": true
+    },
+    "dayStates": {
+      "ordinary": {
+        "bloom": 1,
+        "fall": 14,
+        "bodyDataDay": "count"
+      },
+      "birthday": {
+        "date": "11 November",
+        "bloom": 1,
+        "fall": 96,
+        "bodyDataDay": "today",
+        "skyShowerShare": 0.45,
+        "skyShowerWhenFallAbove": 40
+      },
+      "recheck": "updateDay() at boot and every 60s, local time",
+      "preview": "?date=YYYY-MM-DD"
+    },
+    "quietMask": {
+      "retired": true,
+      "note": "no element carries data-quiet; copy sits on the field with a shadow"
+    },
+    "defaultSource": {
+      "video": "media/sakura.mp4",
+      "from": "Sakura.mp4 (2560x1440, 30s) re-encoded to 1280x720 H.264, no audio",
+      "ui": "none: no source picker, upload or drop target; the garden only holds the field until the first frame decodes"
+    },
+    "shadowOnly": {
+      "selectors": [
+        ".t1",
+        ".t2",
+        ".dot",
+        ".d2",
+        ".d1",
+        ".vkana",
+        ".poem span",
+        ".wish span",
+        ".count b",
+        ".count span",
+        ".src-txt b",
+        ".src-txt small",
+        ".link",
+        ".status"
+      ],
+      "method": "8 crisp text-shadow offsets + 2 blurs in var(--sky)",
+      "halo": {
+        "default": "3px",
+        "poem": "4px",
+        "date": "4px",
+        "t1": "3px",
+        "t2": "5px"
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Title",
+      "kind": "custom",
+      "refersTo": "title-name",
+      "description": "Two-line mincho h1, \"Happy Birthday,\" over a giant さくら, with the vertical kana column beside it.",
+      "html": "<div class=\"ds-title-wrap\"><p class=\"ds-vkana\">おたんじょうび　おめでとう</p><h1 class=\"ds-title\"><span class=\"ds-t1\">Happy Birthday,</span><span class=\"ds-t2\">さくら</span></h1></div>",
+      "css": ".ds-title-wrap{display:flex;gap:20px;align-items:flex-start;background:#a9cfdd;padding:24px;color:#1f2428}.ds-vkana{margin:8px 0 0;writing-mode:vertical-rl;font-family:'Zen Kaku Gothic New',sans-serif;font-size:13px;font-weight:700;letter-spacing:.5em}.ds-title{display:grid;justify-items:start;margin:0;font-family:'Shippori Mincho B1',serif;font-weight:800;letter-spacing:-.03em;white-space:nowrap}.ds-t1{font-size:44px;line-height:1.1;letter-spacing:-.02em}.ds-t2{font-size:120px;line-height:1;margin-left:-.06em}"
+    },
+    {
+      "name": "Date",
+      "kind": "custom",
+      "refersTo": "date-outline",
+      "description": "11.11 in Jost 800; first 11 hollow on ordinary days, both filled on the day (.is-today).",
+      "html": "<div class=\"ds-dates\"><p class=\"ds-date\"><span class=\"ds-d1\">11</span><span class=\"ds-dot\">.</span><span>11</span></p><p class=\"ds-date is-today\"><span class=\"ds-d1\">11</span><span class=\"ds-dot\">.</span><span>11</span></p></div>",
+      "css": ".ds-dates{display:flex;gap:40px;background:#a9cfdd;padding:28px 24px}.ds-date{margin:0;color:#1f2428;font-family:Jost,sans-serif;font-weight:800;font-size:96px;line-height:.78;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.ds-d1{color:transparent;-webkit-text-stroke:2px #1f2428}.ds-date.is-today .ds-d1{color:#1f2428;-webkit-text-stroke:0}.ds-dot{margin:0 .04em}"
+    },
+    {
+      "name": "Wish",
+      "kind": "custom",
+      "refersTo": "wish",
+      "description": "Two-line tracked gothic wish, right-aligned on desktop.",
+      "html": "<p class=\"ds-wish\"><span>生まれてきてくれて、</span><span>ありがとう。</span></p>",
+      "css": ".ds-wish{display:grid;justify-items:end;margin:0;padding:20px;background:#a9cfdd;color:#1f2428;font-family:'Zen Kaku Gothic New',sans-serif;font-size:15px;font-weight:700;letter-spacing:.32em;line-height:2}"
+    },
+    {
+      "name": "Day Counter",
+      "kind": "custom",
+      "refersTo": "counter-value",
+      "description": "Mono day count over a Latin label; reads Today on 11 November.",
+      "html": "<div class=\"ds-counts\"><p class=\"ds-count\"><b>343</b><span>days until 11.11</span></p><p class=\"ds-count\"><b>Today</b><span>11 November · every year</span></p></div>",
+      "css": ".ds-counts{display:flex;gap:40px;background:#a9cfdd;padding:20px;color:#1f2428}.ds-count{display:grid;justify-items:end;gap:4px;margin:0}.ds-count b{font-family:'JetBrains Mono',monospace;font-size:40px;font-weight:500;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.ds-count span{font-family:Jost,sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lettered Garden",
+    "overview": "The landscape is the typography. The page's one clip, Sakura.mp4, is sampled to one pixel per character cell and re-lettered on a full-bleed canvas with a 70-character ramp, sparse to dense: `` .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$``. Every glyph keeps its source pixel's colour, so the garden reads sky, sage and blossom, and the clip keeps its own palette. The page is one viewport and never scrolls. Over the field sits a birthday card for Sakura, who is celebrated every 11 November: a heavy mincho greeting \"Happy Birthday,\" over a giant さくら, a vertical kana column beside it, a giant 11.11 in Jost, a tracked one-line wish and a mono day counter. There is no furniture: no buttons, toggles or source picker.\n\nDensity is the whole drama. The canopy is a dense, bright mass; sky and lawn stay sparse punctuation; the copy sits in clean pockets the field leaves open for it. The motion grammar is continuous slow wind noise, a re-roll shimmer in dense cells and falling petals. On an ordinary day the garden is in full bloom with a light fall; on 11 November itself the date fills solid, the counter reads Today and petals shower across the whole sky. The cursor is the wind.\n\nThe world refuses the standard hero-over-background-video and any neon \"matrix\" ASCII: no gradients on UI, no glow, no cards, no green-on-black.",
+    "keyCharacteristics": [
+      "Full-bleed ASCII glyph field as the hero; UI floats over it with no containers.",
+      "Per-glyph source colour; pink lives only in blossoms and petals.",
+      "Heavy mincho display, Jost numerals, Japanese gothic for the wish and kana, small bold Latin labels, mono for the counter.",
+      "One page state per day: an ordinary-day count, and the day itself, which fills the date and brings the shower.",
+      "Two grounds: pale sky by default, pure black when a dark video takes over."
+    ],
+    "rules": [
+      {
+        "name": "The Blossom Only Rule",
+        "body": "Pink appears only in blossom cells and petals. No UI element, label, rule or state uses pink, the birthday state included.",
+        "section": "colors"
+      },
+      {
+        "name": "The Source Colour Rule",
+        "body": "A glyph's colour is its source pixel's colour, lifted toward white when brighter than the ground's pivot and pulled toward ink when darker. Never recolour the field to a single UI hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dark Ground Rule",
+        "body": "When at least 55% of cells in a video frame have luminance under 0.15, the ground turns black; it turns back only when that share falls under 42%. On the dark ground, cells under 0.15 get no glyph at all: black stays plain black and only the lit subject is lettered. The first reading of a new video snaps with no fade, so a black clip never flashes sky blue; later flips ease over 0.8s.",
+        "section": "colors"
+      },
+      {
+        "name": "The Eleven Pixel Floor",
+        "body": "Readable small text is never under 11px: labels, captions, status, the counter label, source captions and the phone kana column all sit at 11px or above.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Means Measured Rule",
+        "body": "JetBrains Mono sets the counter (the number of days, or the word Today in that same slot), and the glyph field itself; it never sets prose.",
+        "section": "typography"
+      },
+      {
+        "name": "The Quiet Mask Rule",
+        "body": "Retired: no element is masked. Every line of copy sits on the glyph field and casts a ground-colour text-shadow instead.",
+        "section": "layout"
+      },
+      {
+        "name": "The Lit Canopy Sheen Rule",
+        "body": "The thin-film sheen (a drifting pink-blue-violet film at 0.38 strength) touches only lit blossom cells, and is removed under any masked cell. Clouds, sky, lawn and copy never shimmer with it.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do let the copy sit in pockets the field leaves open: copy boxes empty their cells and feather over 4 cells.",
+      "Do keep the lawn and sky sparse: only cells that differ clearly from the ground pivot get a glyph, so they read as light punctuation.",
+      "Do keep every glyph its source colour, and keep blossom the only pink.",
+      "Do mark the day through the date and the field: fill both halves of 11.11, read Today, and let the petals shower across the sky.",
+      "Do switch to the black ground for mostly dark video (55% on, 42% off) and leave dark cells empty there.",
+      "Do keep readable small text at 11px or larger.",
+      "Do cap the loop near 30 fps and honour reduced motion."
+    ],
+    "donts": [
+      "Don't cut hard rectangular holes in the field; the kana column thins it per character and copy masks feather at their edges.",
+      "Don't letter glyphs or petals over copy.",
+      "Don't put the thin-film sheen anywhere but lit canopy cells; never on clouds.",
+      "Don't fill the lawn with dense glyphs.",
+      "Don't use pink outside blossoms and petals, including on the birthday itself.",
+      "Don't add cards, panels, gradients, glows or drop shadows to the UI layer.",
+      "Don't fade the ground on a new video's first reading."
+    ]
+  }
+}
