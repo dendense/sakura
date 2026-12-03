@@ -108,7 +108,8 @@ body[data-day="today"] .d1 { color: var(--ink); -webkit-text-stroke: 0; }
   .poem { left: var(--edge); top: calc(51% + min(22vw, 12dvh) * .78 + 24px); font-size: min(3.9vw, 16px); letter-spacing: .12em; gap: .2em; }
   .poem span + span { padding-left: 2em; }
   .wish { right: auto; left: var(--edge); top: auto; bottom: var(--edge); justify-items: start; font-size: 13px; letter-spacing: .24em; }
-  .count { bottom: var(--edge); }
+  /* above the wish row: "Today" and its label run wider than a day count */
+  .count { bottom: calc(var(--edge) + 68px); }
   .count b { font-size: 30px; }
 
 }

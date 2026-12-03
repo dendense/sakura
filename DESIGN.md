@@ -176,7 +176,7 @@ One fixed viewport (`100dvh`, overflow hidden), no scroll. The canvas is fixed f
 
 **Desktop:** No furniture: the top-left stays open. The h1 right of centre at 49% / 27%, its two lines left-aligned; the vertical kana column 46px left of it at 29%. The 11.11 left-centre at 11% / 52%, the tanka on the same left edge 40px below it. The wish right-aligned at 10% from the right, 75% down. The counter right-aligned in the bottom-right corner at the Edge inset, label under the number with a 4px gap.
 
-**Below 760px:** the title moves to the top-left (Edge, Edge + 40px) with the kana column down the right edge beside it; 11.11 sits at the left edge at 51% with the tanka 24px below it; the wish moves to the bottom-left at the Edge inset, left-aligned, and shares that row with the counter in the bottom-right.
+**Below 760px:** the title moves to the top-left (Edge, Edge + 40px) with the kana column down the right edge beside it; 11.11 sits at the left edge at 51% with the tanka 24px below it; the wish moves to the bottom-left at the Edge inset, left-aligned, and the counter sits right-aligned just above that row (Edge + 68px), since Today and its label run wider than a day count.
 
 ### Named Rules
 **The Shadow Only Rule.** No copy clears or thins the field behind it: the glyph field runs under every line of text, and each line casts a ground-colour text-shadow instead (eight crisp offsets for the edge plus two soft blurs). The edge is 3px by default, 4px on the poem and the date, 3px on "Happy Birthday," and 5px on さくら. The hollow 11 is filled with the ground and keeps its 2px ink outline. On a dark ground the shadow turns black with the ground. Trade-off: small copy over the densest white blossom frames stays visible but busy.
